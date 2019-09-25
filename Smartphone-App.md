@@ -4,7 +4,7 @@ Die App wurde mit dem freien Prototyp Tool Figma erstellt. Es wurde dieses Tool 
 Unter diesem Link kann man den App Prototypen ansehen : 
 https://www.figma.com/file/73YtxPgKIfvgzJjlwJbUSF/SOAPIFY 
 (Kurzbeschreibung: 
-Oben Link Page AppPrototype wählen > Via Play lässt sich der Prototyp starten)
+Oben Links Page AppPrototyp wählen > Via Play lässt sich der Prototyp starten)
 
 Die Original figma-Datei ist Sopify.fig
 
